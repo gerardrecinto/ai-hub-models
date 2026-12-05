@@ -4,7 +4,7 @@ mypy==1.19.1 # for pre-commit
 object-detection-metrics==0.4.post1 # podm, for detection evaluator unit tests
 shapely==2.1.2 # undeclared podm dep, for detection evaluator unit tests
 pre-commit==4.0.1
-pytest>7,<=8.4.2
+pytest<=9.2.0,>=9.2.0
 pytest-cov==5.0.0
 pytest-xdist>3,<=3.8.0
 tflite==2.18.0 # For autofill_manifest_yaml.py
